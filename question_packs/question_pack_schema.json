@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JEE MASTER 2027 Question Pack Schema v1.2",
+  "type": "object",
+  "required": [
+    "packName",
+    "schemaVersion",
+    "questions"
+  ],
+  "properties": {
+    "packName": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "type": "string"
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "subject",
+          "chapterId",
+          "difficulty",
+          "qType",
+          "question",
+          "answer",
+          "explanation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "enum": [
+              "NCERT Based",
+              "JEE Main Practice",
+              "Actual JEE Main PYQ"
+            ]
+          },
+          "origin": {
+            "enum": [
+              "NCERT Example",
+              "NCERT Exercise",
+              "NCERT Exemplar",
+              "NCERT-Based Original Practice",
+              "JEE Main Practice",
+              "Actual JEE Main PYQ"
+            ]
+          },
+          "subject": {
+            "enum": [
+              "Physics",
+              "Chemistry",
+              "Mathematics"
+            ]
+          },
+          "classLevel": {
+            "enum": [
+              "Class 11",
+              "Class 12"
+            ]
+          },
+          "chapterId": {
+            "type": "string",
+            "pattern": "^(PHY|CHM|MAT)-[0-9]{2}$"
+          },
+          "topic": {
+            "type": "string"
+          },
+          "difficulty": {
+            "enum": [
+              "Easy",
+              "Medium",
+              "Hard"
+            ]
+          },
+          "qType": {
+            "enum": [
+              "MCQ",
+              "MSQ",
+              "Numerical"
+            ]
+          },
+          "question": {
+            "type": "string"
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "answer": {
+            "type": "string"
+          },
+          "answerOption": {
+            "type": "string"
+          },
+          "answerText": {
+            "type": "string"
+          },
+          "tolerance": {
+            "type": "number"
+          },
+          "explanation": {
+            "type": "string"
+          },
+          "ncertRef": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer",
+            "minimum": 2015,
+            "maximum": 2027
+          },
+          "examDate": {
+            "type": "string"
+          },
+          "shift": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "sourceUrl": {
+            "type": "string"
+          },
+          "verificationStatus": {
+            "enum": [
+              "Original Verified",
+              "Verified Official Paper",
+              "Memory-Based Verified"
+            ]
+          },
+          "language": {
+            "type": "string",
+            "default": "en"
+          }
+        }
+      }
+    }
+  }
+}

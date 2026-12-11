@@ -1,0 +1,46 @@
+{
+  "packName": "JEE Main Verified Question Pack Template",
+  "schemaVersion": "1.1",
+  "notes": "Allowed labels: 'NCERT Based', 'JEE Main Practice', 'Actual JEE Main PYQ'. Allowed levels: 'NCERT Basic', 'NCERT Exercise & Examples', 'NCERT Exemplar', 'Moderate', 'JEE Main Level'. Allowed qType: 'MCQ', 'MSQ', 'Numerical'. Actual PYQs require verified year (2015-2027) and source metadata.",
+  "questions": [
+    {
+      "id": "CUSTOM-NCERT-PHY-01",
+      "label": "NCERT Based",
+      "subject": "Physics",
+      "classLevel": "Class 11",
+      "chapterId": "PHY-06",
+      "topic": "Escape Velocity",
+      "difficulty": "NCERT Basic",
+      "qType": "Numerical",
+      "ncertRef": "NCERT Class 11 Physics Ch. 8 (Gravitation)",
+      "question": "What is the escape speed (in km/s, rounded to 1 decimal place) from Earth's surface? (Take g = 9.8 m/s^2, R = 6400 km)",
+      "answer": "11.2",
+      "tolerance": 0.1,
+      "explanation": "v_e = sqrt(2gR) = sqrt(2 * 9.8 * 6.4e6) \u2248 11.2 km/s."
+    },
+    {
+      "id": "CUSTOM-PYQ-2019-PHY-01",
+      "label": "Actual JEE Main PYQ",
+      "subject": "Physics",
+      "classLevel": "Class 12",
+      "chapterId": "PHY-12",
+      "topic": "Resistivity",
+      "difficulty": "JEE Main Level",
+      "qType": "MCQ",
+      "year": 2019,
+      "examDate": "09 Jan 2019",
+      "shift": "Shift 1",
+      "source": "Replace with verified NTA paper reference",
+      "sourceUrl": "https://nta.ac.in/",
+      "question": "Replace with verbatim verified PYQ text",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "answer": "0",
+      "explanation": "Add verified step-by-step solution."
+    }
+  ]
+}
